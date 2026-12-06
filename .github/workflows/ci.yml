@@ -27,3 +27,6 @@ jobs:
       # Step 4: Optional: Echo success message
       - name: Build Success
         run: echo "CI Pipeline executed successfully!"
+
+      - name: Print Python Version
+        run: python --version
